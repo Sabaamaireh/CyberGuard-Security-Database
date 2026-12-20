@@ -52,4 +52,4 @@ and created for educational purposes.
 ## Author
 
 Saba Amaireh
-Computer & Communication Engineering
+Computer & Electrical Engineering
